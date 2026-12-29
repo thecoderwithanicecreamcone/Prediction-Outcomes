@@ -23,7 +23,7 @@ This repository contains per-mutation predictions for the N-SH2 domain
 
 | File | Description |
 |------|-------------|
-| `Full Predictions + Filtered` | Merged predictions from all models on a select few mutations|
+| `Full Predictions + Filtered.csv` | Merged predictions from all models on a select few mutations|
 
 ## Column Descriptions
 
