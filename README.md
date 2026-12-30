@@ -63,11 +63,6 @@ ESM-1v uses masked marginal scoring to evaluate the compatibility of an amino ac
 The mutation score is calculated as:
 
 $$
-S_{\mathrm{ESM}} =
-\log P(a_{\mathrm{mut}}\mid x_{\mathrm{masked}})
-$$
--
-$$
 \log P(a_{\mathrm{WT}}\mid x_{\mathrm{masked}})
 $$
 
