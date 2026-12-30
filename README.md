@@ -42,9 +42,9 @@ ThermoMPNN predicts the change in protein stability associated with a mutation.
 
 The conventional stability difference is expressed as:
 
-\[
+$$
 \Delta\Delta G = \Delta G_{\mathrm{mutant}}-\Delta G_{\mathrm{WT}}
-\]
+$$
 
 Where:
 
@@ -62,12 +62,12 @@ ESM-1v uses masked marginal scoring to evaluate the compatibility of an amino ac
 
 The mutation score is calculated as:
 
-\[
+$$
 S_{\mathrm{ESM}} =
 \log P(a_{\mathrm{mut}}\mid x_{\mathrm{masked}})
 -
 \log P(a_{\mathrm{WT}}\mid x_{\mathrm{masked}})
-\]
+$$
 
 Where:
 
@@ -89,10 +89,10 @@ Rosetta evaluates protein structures using molecular energy functions. In this p
 
 The energy difference is calculated as:
 
-\[
+$$
 \Delta E_{\mathrm{Rosetta}} =
 E_{\mathrm{mutant}}-E_{\mathrm{WT}}
-\]
+$$
 
 The implementation uses local structural optimization and selects the lowest-energy result from three repetitions for each variant.
 
@@ -109,10 +109,10 @@ FoldX estimates changes in protein folding stability using an empirical energy f
 
 The conventional stability difference is expressed as:
 
-\[
+$$
 \Delta\Delta G_{\mathrm{FoldX}} =
 \Delta G_{\mathrm{mutant}}-\Delta G_{\mathrm{WT}}
-\]
+$$
 
 The workflow uses `RepairPDB` followed by `BuildModel`, with three model runs.
 
@@ -176,10 +176,10 @@ DSF measures protein melting temperature (Tm), which can be used to compare the 
 
 The experimental difference in melting temperature is calculated as:
 
-\[
+$$
 \Delta T_m =
 T_{m,\mathrm{mutant}}-T_{m,\mathrm{WT}}
-\]
+$$
 
 Interpretation:
 
