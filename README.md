@@ -135,7 +135,7 @@ The scoring conventions above refer to the calculations implemented in this proj
 
 | File | Description |
 |---|---|
-| `Full Predictions + Filtered` | Combined prediction dataset containing results from the computational models for selected mutations. |
+| `All Predictions` | Combined prediction dataset containing results from the computational models for selected mutations. |
 | `Stability_Predictor.ipynb` | Computational notebook used to generate and process stability predictions, where included. |
 
 Additional scripts, input structures, and intermediate datasets may be included as the project develops.
